@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Number Guessing Game | 10-Try Challenge</title>
+    <meta
+      name="description"
+      content="Play a free number guessing game. Use higher-or-lower clues to find the hidden number from 1 to 100 in ten guesses."
+    />
+    <meta name="theme-color" content="#090b12" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Free Number Guessing Game | 10-Try Challenge" />
+    <meta
+      property="og:description"
+      content="Use higher-or-lower clues to find the hidden number from 1 to 100 in ten guesses."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Free Number Guessing Game | 10-Try Challenge" />
+    <meta
+      name="twitter:description"
+      content="Use higher-or-lower clues to find the hidden number from 1 to 100 in ten guesses."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-card" aria-labelledby="game-title">
+      <p class="eyebrow">Number Logic Challenge</p>
+      <h1 id="game-title">Crack the Number</h1>
+      <p class="instructions">Use the higher/lower clues to find the number from <strong>1</strong> to <strong>100</strong> in 10 guesses.</p>
+
+      <div class="stats" aria-label="Game status">
+        <div>
+          <span id="attempt-count">0</span>
+          <small>Attempts</small>
+        </div>
+        <div>
+          <span id="attempts-left">10</span>
+          <small>Left</small>
+        </div>
+      </div>
+
+      <form id="guess-form" novalidate>
+        <label for="guess-input">Enter your guess</label>
+        <div class="guess-row">
+          <input
+            id="guess-input"
+            name="guess"
+            type="number"
+            min="1"
+            max="100"
+            inputmode="numeric"
+            autocomplete="off"
+            required
+          />
+          <button id="guess-button" type="submit">Guess</button>
+        </div>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite">Make your first guess!</p>
+      <button id="new-game-button" class="new-game" type="button" hidden>Play again</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
